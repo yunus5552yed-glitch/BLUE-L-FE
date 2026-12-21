@@ -1,0 +1,6 @@
+{
+  "name": "BLUE LİFE & PRİME OFİS — Drive Yedek Pilotu",
+  "description": "Özel yayınlanmamış önizleme: yerel ZIP arşivleme, SHA-256 manifest doğrulama, geri yükleme önizleme ve saha takip pilotu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
